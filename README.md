@@ -149,5 +149,5 @@ Message History
 
 **Monikaanbazhagan**
 
-AI Recipe Recommender Project using LangChain and Google Gemini API.
+
 
